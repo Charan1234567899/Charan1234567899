@@ -8,4 +8,4 @@ I'm a Cybersecurity student at Purdue University who likes building things and f
 
 **Tools I use:** Java · Python · TypeScript · JavaScript · Solidity · React · Next.js · Tailwind CSS · Hardhat · Git
 
-📫 [LinkedIn](https://www.linkedin.com/in/sai-sricharan-venkata-kristem-40192a433)
+📫 [LinkedIn](https://www.linkedin.com/in/charankristem)
